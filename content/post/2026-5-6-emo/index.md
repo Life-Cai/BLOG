@@ -7,7 +7,7 @@ image:
 math: 
 license: false
 comments: true
-draft: false
+draft: true
 build:
     list: always    # Change to "never" to hide the page from the list
 ---
